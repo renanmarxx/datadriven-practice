@@ -2,7 +2,7 @@
 
 *One row per user. Everything they did, or didn't do.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/user_360)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/user_360)
 
 ## How it went
 
