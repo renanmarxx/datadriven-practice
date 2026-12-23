@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/renanmarx), committed here
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [User 360](./practice/sql/user-360) | SQL | Hard | 2026-11-25 |
+| [Just Browsing](./practice/sql/just-browsing) | SQL | Hard | 2026-11-25 |
 | [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-11-25 |
 | [The High and the Low](./practice/sql/the-high-and-the-low) | SQL | Hard | 2026-11-07 |
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-11-07 |

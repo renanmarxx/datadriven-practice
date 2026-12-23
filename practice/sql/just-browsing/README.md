@@ -1,8 +1,8 @@
-# User 360
+# Just Browsing
 
-*One row per user. Everything they did, or didn't do.*
+*You bought nothing and we noticed*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/user_360)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/just_browsing)
 
 ## How it went
 
